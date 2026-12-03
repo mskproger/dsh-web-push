@@ -56,7 +56,12 @@ English version: [README.md](README.md).
 dsh plugin --profile web add github:mskproger/dsh-web-push
 ```
 
-Затем добавьте `dsh-web-push` в `dsh.profile.bundles` в `package.json` этого профиля.
+Команда ставит пакет и сама дописывает его в `dsh.profile.bundles`; после этого перезапустите
+профиль. Если ставите своим менеджером пакетов — добавьте `dsh-web-push` в `dsh.profile.bundles`
+вручную.
+
+На prerelease-версиях DSH установка может сообщить о несовместимости из-за `engines.dsh`:
+разрешите плагин через version exemption или удалите поле `engines.dsh` из `package.json`.
 
 ## Настройка
 

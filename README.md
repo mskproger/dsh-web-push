@@ -56,7 +56,12 @@ VAPID keys and subscriptions live in `$DSH_HOME/push/` (`vapid.json`, `subscript
 dsh plugin --profile web add github:mskproger/dsh-web-push
 ```
 
-Then add `dsh-web-push` to `dsh.profile.bundles` in that profile's `package.json`.
+The command installs the package and appends it to `dsh.profile.bundles`; restart the profile
+afterwards. If you install with your own package manager instead, add `dsh-web-push` to
+`dsh.profile.bundles` yourself.
+
+Installing on a DSH prerelease may report an incompatibility because of `engines.dsh`; grant a
+version exemption in the plugin manager, or drop the `engines.dsh` field from `package.json`.
 
 ## Configure
 
