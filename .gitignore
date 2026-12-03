@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Local state and secrets
+push/
+vapid.json
+subscriptions.json
+*.log
+.env
+.env.*
+
+# Editors and OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

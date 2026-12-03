@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Web Push",
+    "description": "Delivers native notifications to the home-screen web app when the agent needs approval.",
+    "detail": "docs/DETAIL.md"
+  }
+}
