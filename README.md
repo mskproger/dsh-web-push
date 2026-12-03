@@ -127,6 +127,20 @@ not from a Safari tab.
 - Subscriptions are bound to the origin: changing the domain means subscribing again.
 - This plugin only observes the approval request — it never approves or denies it.
 
+## Updating
+
+The plugin manager refuses to install a package that is already present (`already-installed`), so an
+update is an explicit pair — remove, then install:
+
+```sh
+dsh plugin --profile web remove dsh-web-push
+dsh plugin --profile web add github:mskproger/dsh-web-push
+```
+
+In the Desktop app use **Plugins → Remove**, then **Add plugin** with the same git reference.
+State the plugin keeps — the VAPID keys and the existing subscriptions in `$DSH_HOME/push/` —
+survives, so phones do not need to subscribe again.
+
 ## Protecting secrets
 
 The repository is meant to stay impersonal. Domain names, LAN addresses and tokens belong in your
