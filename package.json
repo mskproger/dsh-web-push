@@ -1,6 +1,6 @@
 {
   "name": "dsh-web-push",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Native Web Push notifications for the DeepSeek Harness home-screen web app when the agent needs approval",
   "type": "module",
   "license": "MIT",

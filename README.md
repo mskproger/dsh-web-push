@@ -127,6 +127,22 @@ not from a Safari tab.
 - Subscriptions are bound to the origin: changing the domain means subscribing again.
 - This plugin only observes the approval request — it never approves or denies it.
 
+## Protecting secrets
+
+The repository is meant to stay impersonal. Domain names, LAN addresses and tokens belong in your
+profile's `cordis.patch.yml`, which is never versioned here.
+
+A pre-commit hook is included. Enable it once per clone and teach it your own patterns:
+
+```sh
+git config core.hooksPath .githooks
+printf '%s\n' 'my-domain\.ru|10\.0\.0\.' > "$(git rev-parse --git-dir)/secret-patterns"
+```
+
+The hook blocks a commit when staged lines match a generic secret shape (`ghp_…`, `sk-or-v1-…`,
+`BEGIN … PRIVATE KEY`) or one of your local patterns. `.git/secret-patterns` never leaves your
+machine.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
